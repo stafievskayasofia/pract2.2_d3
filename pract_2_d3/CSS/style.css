@@ -1,0 +1,28 @@
+.controls-row {
+    display: flex;
+    gap: 20px;
+}
+
+.control-group {
+    flex: 1;
+    min-width: 200px;
+}
+
+.buttons-row p {
+    display: flex;
+    gap: 10px;
+    margin: 0;
+}
+
+.animation-range {
+    display: inline;
+}
+
+input[type="number"] {
+    width: 80px;
+    margin: 5px;
+}
+
+.setting-group, .setting-group-two {
+    display: none;
+}
